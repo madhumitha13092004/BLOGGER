@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Byteline – A Technology Blog</title>
+  <meta name="description" content="Clear, calm writing about web, AI and software.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="#top">Byte<span>line</span></a>
+    <nav>
+      <a href="#posts">Articles</a>
+      <a href="#about">About</a>
+      <a href="#subscribe">Subscribe</a>
+      <button id="theme" aria-label="Toggle dark mode">🌙</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">A technology blog</p>
+      <h1>Simple words for <em>complex tech.</em></h1>
+      <p class="lead">Web development, AI and software craft, explained clearly and without the noise.</p>
+      <div class="search">
+        <input id="search" type="search" placeholder="Search articles…" aria-label="Search articles">
+      </div>
+    </section>
+
+    <section class="featured" id="featured"></section>
+
+    <section id="posts" class="section">
+      <div class="head">
+        <h2>Latest articles</h2>
+        <div class="chips" id="chips"></div>
+      </div>
+      <div class="grid" id="grid"></div>
+      <p class="empty" id="empty">No articles match your search.</p>
+    </section>
+
+    <section id="about" class="about section">
+      <div class="avatar">✍️</div>
+      <div>
+        <h2>About the author</h2>
+        <p>Hi, I’m a frontend developer who writes about the web, AI and the tools I use every day. I share what I learn in plain language so you can build things faster.</p>
+      </div>
+    </section>
+
+    <section id="subscribe" class="subscribe">
+      <h2>Get new articles by email</h2>
+      <p>One short email when a new post is published. No spam.</p>
+      <form id="form">
+        <input id="email" type="email" placeholder="you@example.com" required aria-label="Email address">
+        <button type="submit">Subscribe</button>
+      </form>
+      <p class="msg" id="msg"></p>
+    </section>
+  </main>
+
+  <footer class="foot">© <span id="year"></span> Byteline. Built with HTML, CSS and JavaScript.</footer>
+
+  <div class="reader" id="reader" aria-hidden="true">
+    <article class="paper" role="dialog" aria-modal="true">
+      <button class="close" id="close" aria-label="Close">✕</button>
+      <div id="article"></div>
+    </article>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
